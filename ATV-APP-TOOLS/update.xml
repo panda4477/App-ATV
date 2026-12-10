@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ATV Boot Tool - ไฟล์แจ้งอัปเดต
+  ออกเวอร์ชันใหม่: แก้แค่บรรทัดที่มี ★ แล้วอัปโหลดไฟล์นี้ขึ้น GitHub
+-->
+<update>
+    <!-- ล็อกแอป: 0 = ใช้งานได้ปกติ, 1 = ล็อก (ทุกเครื่องใช้แอปไม่ได้ จะเห็นข้อความด้านล่าง) -->
+    <lock>0</lock>
+
+    <!-- ข้อความที่แสดงตอนแอปถูกล็อก -->
+    <lockMessage lang="th">แอปปิดปรับปรุงชั่วคราว กรุณาลองใหม่ภายหลัง</lockMessage>
+    <lockMessage lang="en">The app is temporarily unavailable. Please try again later.</lockMessage>
+
+    <!-- ★ เลขเวอร์ชัน (ตัวเลขล้วน) ต้องมากกว่าเดิมทุกครั้ง = versionCode ในแอป -->
+    <versionCode>45</versionCode>
+
+    <!-- ★ ชื่อเวอร์ชันที่โชว์ให้ผู้ใช้เห็น -->
+    <versionName>4.5</versionName>
+
+    <!-- ★ ลิงก์ดาวน์โหลด APK (ลิงก์ตรง ไม่ใช่หน้าเว็บ) -->
+    <url>https://github.com/USER/REPO/releases/download/v4.5/ATV_Boot_Tool_V4_5_GoogleTV.apk</url>
+
+    <!-- บังคับอัปเดต: true = ต้องอัปเดตก่อนใช้แอป, false = กด "ภายหลัง" ได้ -->
+    <force>false</force>
+
+    <!-- ★ มีอะไรใหม่ (1 บรรทัด = 1 ข้อ) -->
+    <changelog lang="th">
+        เพิ่ม Wallpaper, ฟอนต์ระบบ, Private DNS
+        เพิ่ม TOOLS 19 อย่าง
+        แก้แฟลช ODM_EXT สล็อต B + เพิ่ม AUTO slot
+    </changelog>
+    <changelog lang="en">
+        Added Wallpaper, system fonts, Private DNS
+        Added 19 TOOLS
+        Fixed ODM_EXT slot B flashing + AUTO slot
+    </changelog>
+</update>
